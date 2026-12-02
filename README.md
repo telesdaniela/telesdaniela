@@ -32,7 +32,7 @@ Estou em formação na área de **Qualidade de Software (QA)** e uso este espaç
 
 ## 📬 Vamos conversar?
 
-- 💼 LinkedIn: [adicione aqui o link do seu perfil]([https://www.linkedin.com/](https://www.linkedin.com/in/telesdaniela/))
+- 💼 LinkedIn: [linkedin.com/in/telesdaniela](https://www.linkedin.com/in/telesdaniela/)
 - 🐙 GitHub: [github.com/telesdaniela](https://github.com/telesdaniela)
 
 Estou sempre aberta a dicas, feedbacks e trocas de experiência! 🚀
